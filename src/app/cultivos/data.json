@@ -1,0 +1,1786 @@
+{
+ "featured": [
+  {
+   "name": "Aspergillus",
+   "text": [
+    "Aspergillus es un hongo altamente aeróbico, que crece particularmente bien en ambientes que son altos en concentraciones de azúcar o concentración de sal. Aspergillus también es capaz de crecer en ambientes que se agotan de nutrientes."
+   ],
+   "species": [
+    "A. awamori",
+    "A. niger",
+    "A. oryzae"
+   ]
+  },
+  {
+   "name": "Bacillus",
+   "text": [
+    "Los bacilos tienen la particularidad de ser bacterias formadoras de esporas capaces de soportar temperaturas más altas y más frías, así como entornos más húmedos que la mayoría de las demás bacterias."
+   ],
+   "species": [
+    "Bacillus aminovorans",
+    "Bacillus amyloliquefaciens",
+    "Bacillus aporrhoeus",
+    "Bacillus azotoformans",
+    "Bacillus badius",
+    "Bacillus brevis",
+    "Bacillus cereus",
+    "Bacillus circulans",
+    "Bacillus clausii",
+    "Bacillus coagulans",
+    "Bacillus coagulans MS-99®",
+    "Bacillus filamentosus",
+    "Bacillus firmus",
+    "Bacillus indicus",
+    "Bacillus laterosporus",
+    "Bacillus lentus",
+    "Bacillus licheniformis",
+    "Bacillus macerans",
+    "Bacillus marisflavi",
+    "Bacillus megaterium",
+    "Bacillus mesentericus",
+    "Bacillus methylotrophicus",
+    "Bacillus mucilaginosus",
+    "Bacillus mycoides",
+    "Bacillus nematocida",
+    "Bacillus pasteuri",
+    "Bacillus polyfermenticus",
+    "Bacillus polymyxa",
+    "Bacillus pumilus",
+    "Bacillus safensis",
+    "Bacillus simplex",
+    "Bacillus sphaericus",
+    "Bacillus subtilis",
+    "Bacillus subtilis ssp. natto",
+    "Bacillus tequilensis",
+    "Bacillus thuringiensis",
+    "Bacillus thuringiensis spp. israelensis",
+    "Bacillus thuringiensis spp. kurstaki",
+    "Bacillus vallismortis",
+    "Bacillus velzensis"
+   ]
+  },
+  {
+   "name": "Bifidobacterium",
+   "text": [
+    "Las Bifidobacterium son únicas en el sentido de que son el grupo de género más numeroso que se encuentra en los intestinos de los niños y los animales recién nacidos, pero su número disminuye a medida que el huésped envejece. Una de las principales funciones de las Bifidobacterium es fermentar azúcares para producir ácido láctico en los intestinos."
+   ],
+   "species": [
+    "Bifidobacterium adolescentes",
+    "Bifidobacterium animalis",
+    "Bifidobacterium bifidum",
+    "Bifidobacterium bifidus",
+    "Bifidobacterium breve",
+    "Bifidobacterium infantis",
+    "Bifidobacterium lactis",
+    "Bifidobacterium longum"
+   ]
+  },
+  {
+   "name": "Clostridium",
+   "text": [
+    "Los Clostridium son únicos en el sentido de que están formados en gran parte por especies de patógenos humanos. Sin embargo, hay algunas cepas sanas que son muy beneficiosas tanto para los humanos como para los animales, como el Clostridium butyricum."
+   ],
+   "species": [
+    "Clostridium butyricum"
+   ]
+  },
+  {
+   "name": "Bacterias desnitrificantes",
+   "text": [
+    "Las bacterias desnitrificantes son un grupo de bacterias diversas que realizan la desnitrificación a lo largo del ciclo del nitrógeno."
+   ],
+   "species": [
+    "Bacillus ssp.",
+    "Notrosobacteria",
+    "Pseudomonas ssp."
+   ]
+  },
+  {
+   "name": "Enterococcus",
+   "text": [
+    "Los enterococos son únicos en el sentido de que tienen una gran resistencia natural a los antibióticos, capaces de vivir en entornos que matarían a otras bacterias."
+   ],
+   "species": [
+    "Enterococcus faecalis",
+    "Enterococcus faecium",
+    "Enterococcus faecium NCIMB 10415",
+    "Enterococcus faecium DSM 10663"
+   ]
+  },
+  {
+   "name": "Kluyveromyces",
+   "text": [
+    "Kluyveromyces es un organismo único y diverso que se utiliza como probiótico en animales como los caballos, y se encuentra en productos lácteos y entornos vegetales."
+   ],
+   "species": [
+    "Kluyveromyces marxianus",
+    "Kluyveromyces marxianus ssp. fragilis"
+   ]
+  },
+  {
+   "name": "Lacticaseibacillus",
+   "text": [
+    "Lactipcaseibacillus son únicos en la cantidad de ácido láctico que se produce a partir de su actividad (alrededor del 85-90% del azúcar utilizado se convierte en ácido láctico)."
+   ],
+   "species": [
+    "Lacticaseibacillus casei",
+    "Lacticaseibacillus paracasei",
+    "Lacticaseibacillus rhamnosus"
+   ]
+  },
+  {
+   "name": "Lactiplantibacillus",
+   "text": [
+    "Los Lactiplantibacillus son únicos por la cantidad de ácido láctico que producen con su actividad (alrededor del 85-90% del azúcar utilizado se convierte en ácido láctico)."
+   ],
+   "species": [
+    "Lactiplantibacillus pentos (pentosus)",
+    "Lactiplantibacillus plantarum"
+   ]
+  },
+  {
+   "name": "Lactobacillus",
+   "text": [
+    "Lactobacillus son únicos en la cantidad de ácido láctico que se produce a partir de su actividad (alrededor del 85-90% del azúcar utilizado se convierte en ácido láctico).",
+    "Algunas especies concretas, como el Lactobacillus acidophilus, producen enzimas como la proteasa (para digerir las proteínas) y la lipasa (para digerir las grasas), además de inhibir el crecimiento de 23 microorganismos productores de toxinas."
+   ],
+   "species": [
+    "Lactobacillus acidophilus",
+    "Lactobacillus acidophilus DDS®-1",
+    "Lactobacillus acidophilus CECT 4529",
+    "Lactobacillus amylovorus",
+    "Lactobacillus animals",
+    "Lactobacillus buchneri",
+    "Lactobacillus bulgaricus",
+    "Lactobacillus brevis",
+    "Lactobacillus brucei",
+    "Lactobacillus bulgaricus",
+    "Lactobacillus campylobacter",
+    "Lactobacillus casei",
+    "Lactobacillus caucasicus",
+    "Lactobacillus cellobiosus",
+    "Lactobacillus crispatus",
+    "Lactobacillus curvatus",
+    "Lactobacillus coryniformis",
+    "Lactobacillus delbrueckii",
+    "Lactobacillus delbrueckii ssp. bulgaricus",
+    "Lactobacillus diolivorans",
+    "Lactobacillus equi",
+    "Lactobacillus equigenerosi",
+    "Lactobacillus fermentum",
+    "Lactobacillus gallinarum",
+    "Lactobacillus gasseri",
+    "Lactobacillus gasseri BNR17™",
+    "Lactobacillus helveticus",
+    "Lactobacillus jensenii",
+    "Lactobacillus johnsonii",
+    "Lactobacillus kefiranofaciens",
+    "Lactobacillus lactis",
+    "Lactobacillus mucosae",
+    "Lactobacillus oris",
+    "Lactobacillus paracasei",
+    "Lactobacillus pentos",
+    "Lactobacillus pentosaceus",
+    "Lactobacillus pentosus",
+    "Lactobacillus plantarum",
+    "Lactobacillus reuteri",
+    "Lactobacillus reuteri LRC",
+    "Lactobacillus rhamnosus",
+    "Lactobacillus rhamnosus GG",
+    "Lactobacillus sanfranciscensis",
+    "Lactobacillus sakei",
+    "Lactobacillus salivarius",
+    "Lactobacillus sporagenes"
+   ]
+  },
+  {
+   "name": "Lactococcus",
+   "text": [],
+   "species": []
+  },
+  {
+   "name": "Latilactobacillus",
+   "text": [
+    "Latilactobacillus son únicos por la cantidad de ácido láctico que se produce a partir de su actividad (alrededor del 85-90% del azúcar utilizado se convierte en ácido láctico)."
+   ],
+   "species": [
+    "Latilactobacillus sakei"
+   ]
+  },
+  {
+   "name": "Lentilactobacillus",
+   "text": [
+    "Los lentilactobacilos son únicos por la cantidad de ácido láctico que se produce a partir de su actividad (alrededor del 85-90% del azúcar utilizado se convierte en ácido láctico)."
+   ],
+   "species": [
+    "Lentilactobacillus buchneri",
+    "Lentilactobacillus diolivorans"
+   ]
+  },
+  {
+   "name": "Leuconostoc",
+   "text": [
+    "Leuconostoc se utiliza generalmente en la producción de alimentos humanos como el kéfir, el chucrut y el pan de masa madre.",
+    "Este organismo heterofermentativo es capaz de convertir la sacarosa (azúcar) en dextrano."
+   ],
+   "species": [
+    "Leuconostoc mesenteroides",
+    "Leuconostoc oenos"
+   ]
+  },
+  {
+   "name": "Levilactobacillus",
+   "text": [
+    "Levilactobacillus son únicos en la cantidad de ácido láctico que se produce a partir de su actividad (alrededor del 85-90% del azúcar utilizado se convierte en ácido láctico)."
+   ],
+   "species": [
+    "Levilactobacillus brevis"
+   ]
+  },
+  {
+   "name": "Ligilactobacillus",
+   "text": [
+    "Ligilactobacillus son únicos en la cantidad de ácido láctico que se produce a partir de su actividad (alrededor del 85-90% del azúcar utilizado se convierte en ácido láctico)."
+   ],
+   "species": [
+    "Ligilactobacillus animalis",
+    "Ligilactobacillus salivarius"
+   ]
+  },
+  {
+   "name": "Bacterias nitrificantes",
+   "text": [
+    "Las bacterias nitrificantes obtienen su energía oxidando compuestos inorgánicos de nitrógeno."
+   ],
+   "species": [
+    "Mezcla de Nitrosococcus, Nitrosomonas, Nitrobacter, y Nitrococcus"
+   ]
+  },
+  {
+   "name": "Paenibacillus",
+   "text": [
+    "Paenibacillus polymyxa se encuentra principalmente en el suelo y los sedimentos marinos y protege su entorno de agentes patógenos."
+   ],
+   "species": [
+    "Paenibacillus azotofixans",
+    "Paenibacillus durus",
+    "Paenibacillus laterosporus",
+    "Paenibacillus mucilaginosus"
+   ]
+  },
+  {
+   "name": "Pediococcus",
+   "text": [
+    "Pediococcus son similares a Lactobacillus en que la producción de ácido láctico es su principal función metabólica."
+   ],
+   "species": [
+    "Pediococcus",
+    "Pediococcus acidilactici",
+    "Pediococcus lactis",
+    "Pediococcus pentosaceus"
+   ]
+  },
+  {
+   "name": "Phanerochaete",
+   "text": [],
+   "species": [
+    "Phanerochaete chrysosporium"
+   ]
+  },
+  {
+   "name": "Propionibacterium",
+   "text": [
+    "Propionibacterium son únicas en el sentido de que no se adhieren necesariamente a un único conjunto de rasgos observables. Pueden tener forma de bastón o estar ramificadas, y se presentan solas o en parejas o grupos. Propionibacterium pertenecen a la misma clase de Actinobacterias que las Bifidobacterium y Streptomyces."
+   ],
+   "species": [
+    "Propionibacterium",
+    "Propionibacterium acidipropionici",
+    "Propionibacterium freudenreichii",
+    "Propionibacterium freudenreichii ssp. shermanii"
+   ]
+  },
+  {
+   "name": "Pseudomonas",
+   "text": [
+    "Las Pseudomonas son únicas en el sentido de que este género tiene una amplia gama de diversidad metabólica y puede colonizar en muchos entornos diferentes y diversos.",
+    "Las Pseudomonas se encuentran de forma natural en el suelo y el agua."
+   ],
+   "species": [
+    "Pseudomonas aeruginosa",
+    "Pseudomonas aureofaciens",
+    "Pseudomonas citronellolis",
+    "Pseudomonas denitrificans",
+    "Pseudomonas fluorescens",
+    "Pseudomonas guriconensis",
+    "Pseudomonas marginalis",
+    "Pseudomonas putida",
+    "Pseudomonas striata",
+    "Pseudomonas stutzeri",
+    "Pseudomonas syringae",
+    "Pseudomonas testosteroni",
+    "Pseudomonas viridiflava",
+    "Purpureocillium (paecilomyces)",
+    "Purpureocillium lillacinum"
+   ]
+  },
+  {
+   "name": "Saccharomyces",
+   "text": [
+    "Saccharomyces es una levadura conocida principalmente por fermentar azúcares y desprender dióxido de carbono y etanol (alcohol)."
+   ],
+   "species": [
+    "Saccharomyces boulardii",
+    "Saccharomyces cerevisiae (activo)",
+    "Saccharomyces cerevisiae (levadura seca inactiva – IDY)"
+   ]
+  },
+  {
+   "name": "Streptococcus",
+   "text": [
+    "El Streptococcus, al igual que el Lactococcus, tiene la particularidad de ser un anaerobio facultativo, capaz de actuar tanto en medios aerobios como anaerobios."
+   ],
+   "species": [
+    "Streptococcus faecalis",
+    "Streptococcus lactis",
+    "Streptococcus salivarius",
+    "Streptococcus thermophilus"
+   ]
+  },
+  {
+   "name": "Streptomyces",
+   "text": [
+    "Los Streptomyces se encuentran de forma natural en el suelo y en plantas en descomposición. Son únicos en su estructura de “metabolismo secundario” – una estructura compleja que produce la mayoría de los antibióticos viables del mundo, incluyendo: neomicina, cipemycin, grisemycin, bottromycins, cloranfenicol y estreptomicina."
+   ],
+   "species": [
+    "Streptomyces acidiscables",
+    "Streptomyces albogriseolus",
+    "Streptomyces aureofaciens",
+    "Streptomyces avermitilis",
+    "Streptomyces badius",
+    "Streptomyces hygroscopicus",
+    "Streptomyces lavendulae",
+    "Streptomyces lydicus",
+    "Streptomyces nigrescens",
+    "Streptomyces rimosus",
+    "Streptomyces violaceusniger",
+    "Streptomyces viridosporus"
+   ]
+  },
+  {
+   "name": "Trichoderma",
+   "text": [
+    "Los hongos, Trichodermafunciona principalmente como agente de control biológico, previniendo enfermedades en las plantas, principalmente enfermedades de las raíces, pero también foliares."
+   ],
+   "species": [
+    "Trichoderma atroviride",
+    "Trichoderma harzianum",
+    "Trichoderma koningii",
+    "Trichoderma polysopum",
+    "Trichoderma reesei",
+    "Trichoderma viride"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "Acetobacter",
+   "species": [
+    "Acetobacter aceti",
+    "Acetobacter diazotrophicus",
+    "Acetobacter spp",
+    "Acetobacter xylinum"
+   ]
+  },
+  {
+   "name": "Achromobacter",
+   "species": [
+    "Achromobacter denitrificans",
+    "Achromobacter xylosoxidans"
+   ]
+  },
+  {
+   "name": "Acidithiobacillus",
+   "species": [
+    "Acidithiobacillus denitrificans",
+    "Acidithiobacillus ferrooxidans",
+    "Acidithiobacillus novellus",
+    "Acidithiobacillus spp",
+    "Acidithiobacillus thioparus",
+    "Acidithiobacillus thioxidans"
+   ]
+  },
+  {
+   "name": "Acinetobacter",
+   "species": [
+    "Acinetobacter baumanii",
+    "Acinetobacter junii"
+   ]
+  },
+  {
+   "name": "Adlercreutzia",
+   "species": [
+    "Adlercreutzia equolifaciens"
+   ]
+  },
+  {
+   "name": "Acremonium",
+   "species": [
+    "Acremonium chrysogenum"
+   ]
+  },
+  {
+   "name": "Agrobacterium",
+   "species": [
+    "Agrobacterium radiobacter",
+    "Agrobacterium rhizogenes"
+   ]
+  },
+  {
+   "name": "Akkermansia",
+   "species": [
+    "Akkermansia muciniphila"
+   ]
+  },
+  {
+   "name": "Alcaligenes",
+   "species": [
+    "Alcaligenes denitrificans",
+    "Alcaligenes faecalis",
+    "Alcaligenes viscosus"
+   ]
+  },
+  {
+   "name": "Alistipes",
+   "species": [
+    "Alistipes finegoldii",
+    "Alistipes ihumii",
+    "Alistipes indistinctus",
+    "Alistipes inops",
+    "Alistipes onderdonkii spp onderdonkii",
+    "Alistipes putredinis",
+    "Alistipes senegalensis",
+    "Alistipes shahii",
+    "Alistipes spp",
+    "Alistipes timonensis"
+   ]
+  },
+  {
+   "name": "Alternaria",
+   "species": [
+    "Alternaria",
+    "Alternaria tenuis"
+   ]
+  },
+  {
+   "name": "Ampelomyces",
+   "species": [
+    "Ampelomyces quisqualis"
+   ]
+  },
+  {
+   "name": "Anabaena",
+   "species": [
+    "Anabaena ambigua"
+   ]
+  },
+  {
+   "name": "Anaerobutyricum",
+   "species": [
+    "Anaerobutyricum hallii",
+    "Anaerobutyricum suehngenii"
+   ]
+  },
+  {
+   "name": "Anaerostipes",
+   "species": [
+    "Anaerostipes amylophilus",
+    "Anaerostipes butyraticus",
+    "Anaerostipes caccae",
+    "Anaerostipes faecalis",
+    "Anaerostipes hadrus",
+    "Anaerostipes hominis",
+    "Anaerostipes rhamnosivorans",
+    "Anaerostipes spp"
+   ]
+  },
+  {
+   "name": "Antrodia",
+   "species": [
+    "Anabaena ambigua"
+   ]
+  },
+  {
+   "name": "Arthrobacter",
+   "species": [
+    "Artrobacter simplex",
+    "Arthrobacter viscosus"
+   ]
+  },
+  {
+   "name": "Arthrobotrys",
+   "species": [
+    "Arthrobotrys oligospora"
+   ]
+  },
+  {
+   "name": "Aspergillus",
+   "species": [
+    "Aspergillus awamori",
+    "Aspergillus nidulans",
+    "Aspergillus niger",
+    "Aspergillus oryzae",
+    "Aspergillus terreus"
+   ]
+  },
+  {
+   "name": "Atopobium",
+   "species": [
+    "Atopobium vaginae"
+   ]
+  },
+  {
+   "name": "Azadiractina",
+   "species": [
+    "Azadiractina spp"
+   ]
+  },
+  {
+   "name": "Azoracus",
+   "species": [
+    "Azoracus spp"
+   ]
+  },
+  {
+   "name": "Azospirillum",
+   "species": [
+    "Azospirillum brasilense",
+    "Azospirillum lipoferum",
+    "Azospirillum spp."
+   ]
+  },
+  {
+   "name": "Azotobacter",
+   "species": [
+    "Azotobacter chroococcum",
+    "Azotobacter indicus",
+    "Azotobacter spp",
+    "Azotobacter vinelandii"
+   ]
+  },
+  {
+   "name": "Bacillus",
+   "species": [
+    "Bacillus altitudinis",
+    "Bacillus aminovorans",
+    "Bacillus amyloliquefaciens",
+    "Bacillus aporrhoeus",
+    "Bacillus atrophaeus",
+    "Bacillus azotoformans",
+    "Bacillus badius",
+    "Bacillus bataviensis",
+    "Bacillus borstelensis",
+    "Bacillus brevis",
+    "Bacillus cereus",
+    "Bacillus circulans",
+    "Bacillus clausii",
+    "Bacillus coagulans",
+    "Bacillus filamentosus",
+    "Bacillus firmus",
+    "Bacillus flexus",
+    "Bacillus fusiformis",
+    "Bacillus indicus",
+    "Bacillus laterosporus",
+    "Bacillus lentus",
+    "Bacillus licheniformis",
+    "Bacillus macerans",
+    "Bacillus marisflavi",
+    "Bacillus megaterium",
+    "Bacillus megaterium var phosphaticum",
+    "Bacillus mesentericus",
+    "Bacillus methylotrophicus",
+    "Bacillus mojavensis",
+    "Bacillus mucilaginosus",
+    "Bacillus mycoides",
+    "Bacilo natto",
+    "Bacillus nematocida",
+    "Bacillus niacini",
+    "Bacillus paralicheniformis",
+    "Bacillus pasteuri",
+    "Bacillus polyfermenticus",
+    "Bacillus polymyxa",
+    "Bacillus popilliae",
+    "Bacillus pumilus",
+    "Bacillus safensis",
+    "Bacillus simplex",
+    "Bacillus smithii",
+    "Bacillus sonorensis",
+    "Bacillus sphaericus",
+    "Bacillus spp (psicrófilo)",
+    "Bacillus subtilis",
+    "Bacillus subtilis ssp. Natto",
+    "Bacillus tequilensis",
+    "Bacillus thuringiensis",
+    "Bacillus thuringiensis spp. israelensis",
+    "Bacillus thuringiensis spp. kurstaki",
+    "Bacillus vallismortis",
+    "Bacillus velezensis"
+   ]
+  },
+  {
+   "name": "Bacteroides",
+   "species": [
+    "Bacteroides acidifaciens",
+    "Bacteroides capillosus",
+    "Bacteroides dorei",
+    "Bacteroides fragilis",
+    "Bacteroides ovatus",
+    "Bacteroides thetaiotaomicron",
+    "Bacteroides uniformis",
+    "Bacteroides vulgatus",
+    "Bacteroides xylanisolvens"
+   ]
+  },
+  {
+   "name": "Bdellovibrio",
+   "species": [
+    "Bdellovibrio bacteriovorus"
+   ]
+  },
+  {
+   "name": "Beauveria",
+   "species": [
+    "Beauveria bassiana",
+    "Beauveria felina"
+   ]
+  },
+  {
+   "name": "Bifidobacterium",
+   "species": [
+    "Bifidobacterium animalis",
+    "Bifidobacterium adolescentis",
+    "Bifidobacterium bifidum",
+    "Bifidobacterium bifidus",
+    "Bifidobacterium bilis",
+    "Bifidobacterium breve",
+    "Bifidobacterium breviflora",
+    "Bifidobacterium infantil",
+    "Bifidobacterium infantis",
+    "Bifidobacterium lactis",
+    "Bifidobacterium longum"
+   ]
+  },
+  {
+   "name": "Beijerinckia",
+   "species": [
+    "Beijerinckia indca"
+   ]
+  },
+  {
+   "name": "Blautia",
+   "species": [
+    "Blautia coccoides",
+    "Blautia faecis",
+    "Blautia glucerasea",
+    "Blautia hansenii",
+    "Blautia hydrogenotrophica",
+    "Blautia luti",
+    "Blautia marasmi",
+    "Blautia massiliensis",
+    "Blautia producta",
+    "Blautia schinkii",
+    "Blautia spp",
+    "Blautia stercoris",
+    "Blautia wexlerae"
+   ]
+  },
+  {
+   "name": "Brevibacillus",
+   "species": [
+    "Brevibacillus brevis",
+    "Brevibacillus laterosporus",
+    "Brevibacillus parabrevis",
+    "Brevibacillus pumilus"
+   ]
+  },
+  {
+   "name": "Brevibacterium",
+   "species": [
+    "Blautia coccoides",
+    "Blautia faecis",
+    "Blautia glucerasea",
+    "Blautia hansenii",
+    "Blautia hydrogenotrophica",
+    "Blautia luti",
+    "Blautia marasmi",
+    "Blautia massiliensis",
+    "Blautia producta",
+    "Blautia schinkii",
+    "Blautia spp",
+    "Blautia stercoris",
+    "Blautia wexlerae"
+   ]
+  },
+  {
+   "name": "Bradyrhizobium",
+   "species": [
+    "Bradyrhizobium elkanii",
+    "Bradyrhizobium japonicum",
+    "Bradyrhizobium ssp"
+   ]
+  },
+  {
+   "name": "Carnobacterium",
+   "species": [
+    "Carnobacterium maltaromaticum"
+   ]
+  },
+  {
+   "name": "Cellulomonas",
+   "species": [
+    "Cellulomonas cartae",
+    "Cellulomonas gelida",
+    "Cellulomonas uda"
+   ]
+  },
+  {
+   "name": "Chaetomium",
+   "species": [
+    "Chaetomium cuprium"
+   ]
+  },
+  {
+   "name": "Chlorella",
+   "species": [
+    "Chlorella pyrenoidosa"
+   ]
+  },
+  {
+   "name": "Christensenella",
+   "species": [
+    "Christensenella massiliensis",
+    "Christensenella minuta",
+    "Christensenella timonensis"
+   ]
+  },
+  {
+   "name": "Chromatium",
+   "species": [
+    "Chromatium spp"
+   ]
+  },
+  {
+   "name": "Citrobacter",
+   "species": [
+    "Citrobacter braakii",
+    "Citrobacter freundii"
+   ]
+  },
+  {
+   "name": "Chromobacter",
+   "species": [
+    "Chromobacter subtsugae"
+   ]
+  },
+  {
+   "name": "Clonostachys",
+   "species": [
+    "Clonostachys rosea f. rosea"
+   ]
+  },
+  {
+   "name": "Clostridium",
+   "species": [
+    "Clostridium acetobutylicum",
+    "Clostridium beijerinckii",
+    "Clostridium bolteae",
+    "Clostridium butyricum",
+    "Clostridium leptum",
+    "Clostridium methylpentosum",
+    "Clostridium nexile",
+    "Clostridium novyi",
+    "Clostridium ramosum"
+   ]
+  },
+  {
+   "name": "Colletotrichum",
+   "species": [
+    "Colletotrichum gloeosporioides"
+   ]
+  },
+  {
+   "name": "Comamonas",
+   "species": [
+    "Comamonas testosteroni"
+   ]
+  },
+  {
+   "name": "Conidiobolus",
+   "species": [
+    "Conidiobolus macrosporus"
+   ]
+  },
+  {
+   "name": "Cordyceps",
+   "species": [
+    "Cordyceps militaris",
+    "Cordyceps sinensis"
+   ]
+  },
+  {
+   "name": "Corynebacterium",
+   "species": [
+    "Corynebacterium glutamicum",
+    "Corynebacterium rubrum",
+    "Corynebacterium spp"
+   ]
+  },
+  {
+   "name": "Cryptobacterium",
+   "species": [
+    "Cryptobacterium curtum"
+   ]
+  },
+  {
+   "name": "Curvularia",
+   "species": [
+    "Curvularia lunata"
+   ]
+  },
+  {
+   "name": "Escherichia",
+   "species": [
+    "Escherichia coli nissle 1917"
+   ]
+  },
+  {
+   "name": "Entomophthora",
+   "species": [
+    "Entomophthora anisopliae"
+   ]
+  },
+  {
+   "name": "Enterococcus",
+   "species": [
+    "Enterococcus asini",
+    "Enterococcus casseliflavus",
+    "Enterococcus durans",
+    "Enterococcus faecalis",
+    "Enterococcus faecium",
+    "Enterococcus hirae",
+    "Enterococcus lactis"
+   ]
+  },
+  {
+   "name": "Enterobacter",
+   "species": [
+    "Enterobacter sp."
+   ]
+  },
+  {
+   "name": "Eggerthellaceae",
+   "species": [
+    "Eggerthellaceae spp"
+   ]
+  },
+  {
+   "name": "Dysomobacter",
+   "species": [
+    "Dysomobacter welbionis"
+   ]
+  },
+  {
+   "name": "Desulfovibrio",
+   "species": [
+    "Desulfovibrio sulfuricans"
+   ]
+  },
+  {
+   "name": "Dentiscutata",
+   "species": [
+    "Dentiscutata heterogama"
+   ]
+  },
+  {
+   "name": "Denitrobacterium",
+   "species": [
+    "Denitrobacterium detoxificans"
+   ]
+  },
+  {
+   "name": "Eubacterium",
+   "species": [
+    "Eubacterium aurantia",
+    "Eubacterium callanderi",
+    "Eubacterium hallii",
+    "Eubacterium limosum"
+   ]
+  },
+  {
+   "name": "Exophiala",
+   "species": [
+    "Exophiala spinifera"
+   ]
+  },
+  {
+   "name": "Faecalibacterium",
+   "species": [
+    "Faecalibacterium prausnitzii"
+   ]
+  },
+  {
+   "name": "Flavobacter",
+   "species": [
+    "Flavobacter aquatile",
+    "Flavobacter oceanosedimentum"
+   ]
+  },
+  {
+   "name": "Flavobacterium",
+   "species": [
+    "Flavobacterium dehydrogenans"
+   ]
+  },
+  {
+   "name": "Frankia",
+   "species": [
+    "Frankia spp"
+   ]
+  },
+  {
+   "name": "Frateuria",
+   "species": [
+    "Frateuria aurantia"
+   ]
+  },
+  {
+   "name": "Fructilactobacillus",
+   "species": [
+    "Fructilactobacillus sanfranciscensis"
+   ]
+  },
+  {
+   "name": "Funneliformis",
+   "species": [
+    "Funneliformis mosseae"
+   ]
+  },
+  {
+   "name": "Fusarium",
+   "species": [
+    "Fusarium monoliforme",
+    "Fusarium oxysporum",
+    "Fusarum proliferatum"
+   ]
+  },
+  {
+   "name": "Ganoderma",
+   "species": [
+    "Ganoderma lucidum"
+   ]
+  },
+  {
+   "name": "Gibberlla",
+   "species": [
+    "Gibberlla fujikuroi",
+    "Gibberlla saubinetti"
+   ]
+  },
+  {
+   "name": "Gliocladium",
+   "species": [
+    "Gliocladium roseum",
+    "Gliocladium virens"
+   ]
+  },
+  {
+   "name": "Gigaspora",
+   "species": [
+    "Gigaspora decipiens",
+    "Gigaspora margarita"
+   ]
+  },
+  {
+   "name": "Glomus",
+   "species": [
+    "Glomus clarum",
+    "Glomus etunicatum",
+    "Glomus intraradices",
+    "Glomus mosseae",
+    "Glomus proliferum"
+   ]
+  },
+  {
+   "name": "Gluconacetobacter",
+   "species": [
+    "Gluconacetobacter diazotrophicans"
+   ]
+  },
+  {
+   "name": "Gluconobacter",
+   "species": [
+    "Gluconobacter roseus"
+   ]
+  },
+  {
+   "name": "Gordonibacter",
+   "species": [
+    "Gordonibacter pamelaeae",
+    "Gordonibacter urolithinfaciens"
+   ]
+  },
+  {
+   "name": "Herbaspirillum",
+   "species": [
+    "Herbaspirillum frisingense"
+   ]
+  },
+  {
+   "name": "Hericium",
+   "species": [
+    "Hericum erinaceus"
+   ]
+  },
+  {
+   "name": "Hirsutella",
+   "species": [
+    "Hirsutella sinensis",
+    "Hirsutella thompsonii"
+   ]
+  },
+  {
+   "name": "Inonotus",
+   "species": [
+    "Inonotus obliquus"
+   ]
+  },
+  {
+   "name": "Isaria",
+   "species": [
+    "Isaria fumosorosea"
+   ]
+  },
+  {
+   "name": "Kluyveromyces",
+   "species": [
+    "Kluyveromyces marxianus",
+    "Kluyveromyces marxianus ssp. fragilis"
+   ]
+  },
+  {
+   "name": "Lacticaseibacillus",
+   "species": [
+    "Lacticaseibacillus casei",
+    "Lacticaseibacillus paracasei",
+    "Lacticaseibacillus rhamnosus"
+   ]
+  },
+  {
+   "name": "Lactiplantibacillus",
+   "species": [
+    "Lactiplantibacillus pentos (pentosus)",
+    "Lactiplantibacillus plantarum"
+   ]
+  },
+  {
+   "name": "Lactobacillus",
+   "species": [
+    "Lactobacillus acidophilus",
+    "Lactobacillus amylovorus",
+    "Lactobacillus animalis",
+    "Lactobacillus brevis",
+    "Lactobacillus brucei",
+    "Lactobacillus buchneri",
+    "Lactobacillus bulgaricus",
+    "Lactobacillus campylobacter",
+    "Lactobacillus casei",
+    "Lactobacillus caucasicus",
+    "Lactobacillus cellobiosus",
+    "Lactobacillus coryniformis",
+    "Lactobacillus crispatus",
+    "Lactobacillus curvatus",
+    "Lactobacillus delbrueckii",
+    "Lactobacillus diolivorans",
+    "Lactobacillus equi",
+    "Lactobacillus equigenerosi",
+    "Lactobacillus fermentum",
+    "Lactobacillus gallinarum",
+    "Lactobacillus gasseri",
+    "Lactobacillus helveticus",
+    "Lactobacillus jensensii",
+    "Lactobacillus johnsonii",
+    "Lactobacillus kefiranofaciens",
+    "Lactobacillus lactis",
+    "Lactobacillus mucosae",
+    "Lactobacillus oris",
+    "Lactobacillus paracasei",
+    "Lactobacillus pentos (pentosus)",
+    "Lactobacillus pentosaceus",
+    "Lactobacillus plantarum",
+    "Lactobacillus reuteri",
+    "Lactobacillus rhamnosus",
+    "Lactobacillus sakei",
+    "Lactobacillus salivarius",
+    "Lactobacillus sanfranciscensis",
+    "Lactobacillus sporogenes"
+   ]
+  },
+  {
+   "name": "Lactococcus",
+   "species": [
+    "Lactococcus lactis",
+    "Lactococcus lactis ssp. cremoris",
+    "Lactococcus lactis ssp. lactis",
+    "Lactococcus lactis ssp. lactis biovar diacetylactis"
+   ]
+  },
+  {
+   "name": "Latilactobacillus",
+   "species": [
+    "Latilactobacillus sakei"
+   ]
+  },
+  {
+   "name": "Lecanicillium",
+   "species": [
+    "Lecanicillium lecanii"
+   ]
+  },
+  {
+   "name": "Lentilactobacillus",
+   "species": [
+    "Lentilactobacillus buchneri",
+    "Lentilactobacillus diolivorans"
+   ]
+  },
+  {
+   "name": "Leuconostoc",
+   "species": [
+    "Leuconostoc mesenteroides",
+    "Leuconostoc oenos"
+   ]
+  },
+  {
+   "name": "Levilactobacillus",
+   "species": [
+    "Ligilactobacillus animalis",
+    "Ligilactobacillus salivarius"
+   ]
+  },
+  {
+   "name": "Limosilactobacillus",
+   "species": [
+    "Limosilactobacillus cellobiosus",
+    "Limosilactobacillus equi",
+    "Limosilactobacillus equigenerosi",
+    "Limosilactobacillus fermentum",
+    "Limosilactobacillus mucosae",
+    "Limosilactobacillus oris",
+    "Limosilactobacillus reuteri"
+   ]
+  },
+  {
+   "name": "Lysinibacillus",
+   "species": [
+    "Lysinibacillus sphaericus"
+   ]
+  },
+  {
+   "name": "Megamonas",
+   "species": [
+    "Megamonas funiformis",
+    "Megamonas hypermegale",
+    "Megamonas rupellensis"
+   ]
+  },
+  {
+   "name": "Metarhizum",
+   "species": [
+    "Metarhizium anisopliae",
+    "Metarhizum robertsii"
+   ]
+  },
+  {
+   "name": "Mezorhizobium",
+   "species": [
+    "Mezorhizobium ciceri"
+   ]
+  },
+  {
+   "name": "Micrococcus",
+   "species": [
+    "Micrococcus glutamicus",
+    "Micrococcus luteus"
+   ]
+  },
+  {
+   "name": "Mychorrhiza",
+   "species": [
+    "Ecto micorriza",
+    "Endo micorriza",
+    "Ericoid mychorrhiza",
+    "Micorrizas arbusculares vesiculares"
+   ]
+  },
+  {
+   "name": "Mycoplana",
+   "species": [
+    "Mycoplana dimorpha"
+   ]
+  },
+  {
+   "name": "Myrothecium",
+   "species": [
+    "Myrothecium verrucaria"
+   ]
+  },
+  {
+   "name": "Neurospora",
+   "species": [
+    "Neurospora crassa"
+   ]
+  },
+  {
+   "name": "Nitrobacter",
+   "species": [
+    "Nitrobacter alcalicus",
+    "Nitrobacter winogradsky"
+   ]
+  },
+  {
+   "name": "Nitrococcus",
+   "species": [
+    "Nitrococcus mobilis"
+   ]
+  },
+  {
+   "name": "Nitrosomonas",
+   "species": [
+    "Nitrosomonas europaea",
+    "Nitrosomonas eutropha",
+    "Nitrosomonas nitrosa"
+   ]
+  },
+  {
+   "name": "Nocardia",
+   "species": [
+    "Nocardia hydrocarboxydans"
+   ]
+  },
+  {
+   "name": "Nomurea",
+   "species": [
+    "Nomurea rileyi"
+   ]
+  },
+  {
+   "name": "Nostoc",
+   "species": [
+    "Nostoc muscorum"
+   ]
+  },
+  {
+   "name": "Oenococcus",
+   "species": [
+    "Oenococcus oeni"
+   ]
+  },
+  {
+   "name": "Oerskovia",
+   "species": [
+    "Oerskovia xantheneolytica"
+   ]
+  },
+  {
+   "name": "Oxalobacter",
+   "species": [
+    "Oxalobacter formigenes"
+   ]
+  },
+  {
+   "name": "Paecilomyces",
+   "species": [
+    "Paecilomyces fumasoroseus",
+    "Paecilomyces hepiali",
+    "Paecilomyces isaria",
+    "Paecilomyces lilacinus",
+    "Paecilomyces spp.",
+    "Paecilomyces varioti"
+   ]
+  },
+  {
+   "name": "Paenibacillus",
+   "species": [
+    "Paenibacillus azotofixans",
+    "Paenibacillus durus",
+    "Paenibacillus laterosporus",
+    "Paenibacillus mucilaginosus",
+    "Paenibacillus polymyxa",
+    "Paenibacillus validus"
+   ]
+  },
+  {
+   "name": "Pantoea",
+   "species": [
+    "Pantoea aglomerans"
+   ]
+  },
+  {
+   "name": "Parabacteroides",
+   "species": [
+    "Parabacteroides acidifaciens",
+    "Parabacteroides bouchesdurhonensis",
+    "Parabacteroides chartae",
+    "Parabacteroides chinchillae",
+    "Parabacteroides chongii",
+    "Parabacteroides distasonis",
+    "Parabacteroides faecis",
+    "Parabacteroides goldsteinii",
+    "Parabacteroides gordonii",
+    "Parabacteroides johnsonii",
+    "Parabacteroides merdae",
+    "Parabacteroides phacaeensis",
+    "Parabacteroides timonensis",
+    "Paracoccus",
+    "Paraeggerthella"
+   ]
+  },
+  {
+   "name": "Paracoccus",
+   "species": [
+    "Paracoccus dentitrificans",
+    "Paracoccus pantotrophus"
+   ]
+  },
+  {
+   "name": "Paraeggerthella",
+   "species": [
+    "Paraeggerthella hongkongensis"
+   ]
+  },
+  {
+   "name": "Parasutterella",
+   "species": [
+    "Parasutterella excrementihominis"
+   ]
+  },
+  {
+   "name": "Pecilomyces",
+   "species": [
+    "Pecilomyces lilacinus"
+   ]
+  },
+  {
+   "name": "Pediococcus",
+   "species": [
+    "Pediococcus acidilactici",
+    "Pediococcus lactis",
+    "Pediococcus parvulus",
+    "Pediococcus pentosaceus"
+   ]
+  },
+  {
+   "name": "Penicillium",
+   "species": [
+    "Penicillium bilaiae",
+    "Penicillium chrysogenum",
+    "Penicillium citrinum",
+    "Penicillium ochrochloron",
+    "Penicillium roquefortii"
+   ]
+  },
+  {
+   "name": "Phaeospirillum",
+   "species": [
+    "Phaeospirillum moliscianums"
+   ]
+  },
+  {
+   "name": "Phanerochaete",
+   "species": [
+    "Phanerochaete chrysosporium"
+   ]
+  },
+  {
+   "name": "Pichia",
+   "species": [
+    "Pichia farinosa",
+    "Pichia fermentans",
+    "Pichia pastoris"
+   ]
+  },
+  {
+   "name": "Piriformaspora",
+   "species": [
+    "Piriformaspora indica"
+   ]
+  },
+  {
+   "name": "Pleurotus",
+   "species": [
+    "Pleurotus ostreatus"
+   ]
+  },
+  {
+   "name": "Prevotella",
+   "species": [
+    "Prevotella copri"
+   ]
+  },
+  {
+   "name": "Priestia",
+   "species": [
+    "Priestia flexa",
+    "Priestia megaterium"
+   ]
+  },
+  {
+   "name": "Propionibacterium",
+   "species": [
+    "Propionibacterium acidipropionici",
+    "Propionibacterium freudenreichii",
+    "Propionibacterium freudenreichii ssp. shermanii"
+   ]
+  },
+  {
+   "name": "Pseudomonas",
+   "species": [
+    "Pseudomonas aureofaciens",
+    "Pseudomonas azotoformans",
+    "Pseudomonas citronellolis",
+    "Pseudomonas denitrificans",
+    "Pseudomonas fluorescens",
+    "Pseudomonas guriconensis",
+    "Pseudomonas marginalis",
+    "Pseudomonas nitroreducans",
+    "Pseudomonas proradix",
+    "Pseudomonas protegens",
+    "Pseudomonas putida",
+    "Pseudomonas striata",
+    "Pseudomonas stutzeri",
+    "Pseudomonas syringae",
+    "Pseudomonas testosteroni",
+    "Pseudomonas viridiflava"
+   ]
+  },
+  {
+   "name": "Purpureocillium",
+   "species": [
+    "Purpureocillium lillacinum"
+   ]
+  },
+  {
+   "name": "Pythium",
+   "species": [
+    "Pythium oligandrum"
+   ]
+  },
+  {
+   "name": "Rhizobium",
+   "species": [
+    "Rhizobium g10",
+    "Rhizobium hb33",
+    "Rhizobium japonicum",
+    "Rhizobium leguminosarum bv. trifolii",
+    "Rhizobium leguminosarum bv. viciae",
+    "Rhizobium leguminosaruma",
+    "Rhizobium meliloti",
+    "Rhizobium p4"
+   ]
+  },
+  {
+   "name": "Rhizophagus",
+   "species": [
+    "Rhizophagus clarus",
+    "Rhizophagus irregularis",
+    "Rhizophagus proliferus"
+   ]
+  },
+  {
+   "name": "Rhizopus",
+   "species": [
+    "Rhizopus oligosporus",
+    "Rhizopus oryzae",
+    "Rhizopus spp"
+   ]
+  },
+  {
+   "name": "Rhodobacter",
+   "species": [
+    "Rhodobacter sphaeroides",
+    "Rhodobacter spp"
+   ]
+  },
+  {
+   "name": "Rhodococcus",
+   "species": [
+    "Rhodococcus coprophilus",
+    "Rhodococcus erythropolis",
+    "Rhodococcus rhodochrous",
+    "Rhodococcus spp",
+    "Rhodococcus terrae"
+   ]
+  },
+  {
+   "name": "Rhodopseudomonas",
+   "species": [
+    "Rhodopseudomonas capsulata",
+    "Rhodopseudomonas palustris",
+    "Rhodopseudomonas viridis"
+   ]
+  },
+  {
+   "name": "Rhodospirillum",
+   "species": [
+    "Rhodospirillum centenum",
+    "Rhodospirillum fulvum",
+    "Rhodospirillum molischianum",
+    "Rhodospirillum rubrum",
+    "Rhodospirillum ssp."
+   ]
+  },
+  {
+   "name": "Roseburia",
+   "species": [
+    "Roseburia faecis",
+    "Roseburia hominis",
+    "Roseburia intestinalis",
+    "Roseburia inulinivorans",
+    "Roseburia porci",
+    "Roseburia spp"
+   ]
+  },
+  {
+   "name": "Ruminococcus",
+   "species": [
+    "Inonotus obliquus"
+   ]
+  },
+  {
+   "name": "Saccharomyces",
+   "species": [
+    "Saccharomyces boulardii",
+    "Saccharomyces cerevisiae",
+    "Saccharomyces cerevisiae (Activo)",
+    "Saccharomyces cerevisiae (Autolizado)",
+    "Saccharomyces cerevisiae (Pared celular)",
+    "Saccharomyces cerevisiae (hidrolizado)",
+    "Saccharomyces cerevisiae (Idy)"
+   ]
+  },
+  {
+   "name": "Sargassum",
+   "species": [
+    "Sargassum pallidum"
+   ]
+  },
+  {
+   "name": "Schizosaccharomyces",
+   "species": [
+    "Schizosaccharomyces pombe"
+   ]
+  },
+  {
+   "name": "Sclerotium",
+   "species": [
+    "Sclerotium rolsfil"
+   ]
+  },
+  {
+   "name": "Scutellospora",
+   "species": [
+    "Scutellospora heterogama"
+   ]
+  },
+  {
+   "name": "Serratia",
+   "species": [
+    "Serratia marcescens"
+   ]
+  },
+  {
+   "name": "Sinorhizobium",
+   "species": [
+    "Sinorhizobium medicae",
+    "Sinorhizobium meliloti"
+   ]
+  },
+  {
+   "name": "Slackia",
+   "species": [
+    "Slackia equolifaciens",
+    "Slackia exigua"
+   ]
+  },
+  {
+   "name": "Sphingomonas",
+   "species": [
+    "Sphingomonas paucimobilis"
+   ]
+  },
+  {
+   "name": "Spirulina",
+   "species": [
+    "Spirulina"
+   ]
+  },
+  {
+   "name": "Sporothrix",
+   "species": [
+    "Sporothrix fungorum"
+   ]
+  },
+  {
+   "name": "Staphylococcus",
+   "species": [
+    "Staphylococcus carnosus",
+    "Staphylococcus hominis",
+    "Staphylococcus succinus"
+   ]
+  },
+  {
+   "name": "Starkeya",
+   "species": [
+    "Starkeya novella"
+   ]
+  },
+  {
+   "name": "Streptococcus",
+   "species": [
+    "Streptococcus cerevisiae",
+    "Streptococcus faecalis",
+    "Streptococcus lactis",
+    "Streptococcus salivarius",
+    "Streptococcus thermophilus"
+   ]
+  },
+  {
+   "name": "Streptomyces",
+   "species": [
+    "Streptomyces acidiscables",
+    "Streptomyces albogriseolus",
+    "Streptomyces aureofaciens",
+    "Streptomyces avermitilis",
+    "Streptomyces badius",
+    "Streptomyces gracillis",
+    "Streptomyces hygroscopicus",
+    "Streptomyces lavendulae",
+    "Streptomyces lydicus",
+    "Streptomyces microflavus",
+    "Streptomyces nigrescens",
+    "Streptomyces rimosus",
+    "Streptomyces violaceusniger",
+    "Streptomyces viridosporus"
+   ]
+  },
+  {
+   "name": "Sutterella",
+   "species": [
+    "Sutterella megalosphaeroides",
+    "Sutterella morbirenis",
+    "Sutterella parvirubra",
+    "Sutterella wadsworthensis"
+   ]
+  },
+  {
+   "name": "Thermochromatium",
+   "species": [
+    "Thermochromatium tepedum"
+   ]
+  },
+  {
+   "name": "Thiobacillus",
+   "species": [
+    "Thiobacillus denitrificans",
+    "Thiobacillus ferrooxidans",
+    "Thiobacillus novellus",
+    "Thiobacillus spp",
+    "Thiobacillus thioparus",
+    "Thiobacillus thioxidans"
+   ]
+  },
+  {
+   "name": "Torulopsis",
+   "species": [
+    "Torulopsis utilis"
+   ]
+  },
+  {
+   "name": "Trametes",
+   "species": [
+    "Trametes hirsuta",
+    "Trametes versicolor"
+   ]
+  },
+  {
+   "name": "Trichoderma",
+   "species": [
+    "Trichoderma asperellum",
+    "Trichoderma atrobrunneum",
+    "Trichoderma atroviride",
+    "Trichoderma harzianum",
+    "Trichoderma koningii",
+    "Trichoderma longibrachiatum",
+    "Trichoderma polysopum",
+    "Trichoderma reesei",
+    "Trichoderma virens",
+    "Trichoderma viride"
+   ]
+  },
+  {
+   "name": "Trichosporon",
+   "species": [
+    "Trichosporon mycotoxinivorans"
+   ]
+  },
+  {
+   "name": "Verticilium",
+   "species": [
+    "Verticillium chlamydosporium",
+    "Verticillium lecanii",
+    "Verticillium spp"
+   ]
+  },
+  {
+   "name": "Weissella",
+   "species": [
+    "Weissella cibaria"
+   ]
+  },
+  {
+   "name": "Williopsis",
+   "species": [
+    "Williopsis saturnus"
+   ]
+  },
+  {
+   "name": "Xanthomonas",
+   "species": [
+    "Xanthomonas campestris"
+   ]
+  },
+  {
+   "name": "Xenorhabdus",
+   "species": [
+    "Xenorhabdus nematophilus"
+   ]
+  },
+  {
+   "name": "Yarrowia",
+   "species": [
+    "Yarrowia lipolitica"
+   ]
+  },
+  {
+   "name": "Yersinia",
+   "species": [
+    "Yersinia entomophaga"
+   ]
+  },
+  {
+   "name": "Zygosaccharomyces",
+   "species": [
+    "Zygosaccharomyces florentinus"
+   ]
+  }
+ ]
+}
