@@ -2,7 +2,7 @@ import Image from "next/image";
 import { ArrowRight, WhatsappLogo } from "@phosphor-icons/react/ssr";
 import { up, WHATSAPP, wrap, h2, textLink, leaf, button } from "./ui";
 import { Dish } from "./dish";
-import gallery from "./gallery.json";
+import { getGallery } from "./photos";
 
 const solutions = [
   {
@@ -28,7 +28,8 @@ const solutions = [
   },
 ];
 
-export default function Home() {
+export default async function Home() {
+  const gallery = (await getGallery()).filter((group) => group.photos.length);
   return (
     <>
       <main>
@@ -167,10 +168,10 @@ export default function Home() {
                 </h3>
                 <ul className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
                   {group.photos.map((photo, i) => (
-                    <li key={photo}>
-                      <a href={up(photo)} className="relative block aspect-square overflow-hidden rounded-xl bg-surface">
+                    <li key={photo.id}>
+                      <a href={photo.src} className="relative block aspect-square overflow-hidden rounded-xl bg-surface">
                         <Image
-                          src={up(photo)}
+                          src={photo.src}
                           alt={`${group.name}, foto ${i + 1}`}
                           fill
                           sizes="(min-width: 1024px) 240px, (min-width: 640px) 33vw, 50vw"

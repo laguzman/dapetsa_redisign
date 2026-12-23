@@ -42,3 +42,6 @@ next-env.d.ts
 
 # local tooling
 .claude/
+
+# photos uploaded from /admin while working locally
+/public/uploads/

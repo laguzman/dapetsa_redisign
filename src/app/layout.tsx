@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Exo } from "next/font/google";
 import { Footer, Header } from "./chrome";
+import { Splash } from "./splash";
 import "./globals.css";
 
 const exo = Exo({ variable: "--font-exo", subsets: ["latin"] });
@@ -14,8 +15,9 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="es" className={`${exo.variable} antialiased`}>
+    <html lang="es" className={`${exo.variable} antialiased`} suppressHydrationWarning>
       <body className="font-sans">
+        <Splash />
         <Header />
         {children}
         <Footer />

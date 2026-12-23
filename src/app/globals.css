@@ -43,3 +43,17 @@ section[id], footer[id] { scroll-margin-top: 72px; }
 @keyframes fill-line {
   from { transform: scaleY(0); }
 }
+
+.splash-canvas { display: none; }
+.splash .splash-canvas {
+  display: block;
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  width: 100%;
+  height: 100%;
+  background: var(--color-bg);
+}
+/* The splash lands its own logo here, and the hero waits for it. */
+.splash header a > img { visibility: hidden; }
+.splash .rise { animation-play-state: paused; }
