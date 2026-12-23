@@ -1,6 +1,6 @@
 "use client";
 
-import { useActionState, useState, useTransition } from "react";
+import { useActionState, useRef, useState, useTransition } from "react";
 import Image from "next/image";
 import { Trash } from "@phosphor-icons/react";
 import type { Group, Photo } from "../photos";
@@ -45,6 +45,8 @@ async function shrink(file: File) {
 export function Manager({ gallery }: { gallery: Group[] }) {
   const [busy, start] = useTransition();
   const [status, setStatus] = useState("");
+  const [chosen, setChosen] = useState<Photo>();
+  const dialog = useRef<HTMLDialogElement>(null);
 
   function send(event: React.SubmitEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -73,7 +75,7 @@ export function Manager({ gallery }: { gallery: Group[] }) {
   }
 
   function erase(photo: Photo) {
-    if (!confirm("¿Eliminar esta foto de la galería?")) return;
+    dialog.current?.close();
     start(async () => {
       setStatus("Eliminando");
       const error = await remove(photo.id).catch(() => "No hay conexión con el servidor");
@@ -122,7 +124,10 @@ export function Manager({ gallery }: { gallery: Group[] }) {
                 <button
                   type="button"
                   disabled={busy}
-                  onClick={() => erase(photo)}
+                  onClick={() => {
+                    setChosen(photo);
+                    dialog.current?.showModal();
+                  }}
                   aria-label={`Eliminar ${group.name}, foto ${i + 1}`}
                   className="absolute top-2 right-2 flex size-11 items-center justify-center rounded-lg bg-bg/85 transition-colors hover:bg-ink hover:text-bg disabled:opacity-50"
                 >
@@ -133,6 +138,40 @@ export function Manager({ gallery }: { gallery: Group[] }) {
           </ul>
         </section>
       ))}
+
+      <dialog
+        ref={dialog}
+        aria-labelledby="confirmar"
+        className="m-auto w-[min(26rem,calc(100vw-2.5rem))] rounded-xl bg-surface p-6 text-ink backdrop:bg-bg/80"
+      >
+        <h2 id="confirmar" className="text-xl font-semibold">
+          ¿Eliminar esta foto?
+        </h2>
+        <p className="mt-2 text-soft">Se borrará de la galería para siempre. No se puede deshacer.</p>
+        {chosen && (
+          <div className="relative mt-5 aspect-[4/3] overflow-hidden rounded-lg bg-bg">
+            <Image src={chosen.src} alt="Foto que se eliminará" fill sizes="420px" className="object-contain" />
+          </div>
+        )}
+        <div className="mt-6 flex flex-wrap justify-end gap-3">
+          <button
+            type="button"
+            autoFocus
+            onClick={() => dialog.current?.close()}
+            className={`${button} border border-ink/30 hover:bg-ink/10`}
+          >
+            Cancelar
+          </button>
+          <button
+            type="button"
+            onClick={() => chosen && erase(chosen)}
+            className={`${button} bg-red-700 text-white hover:bg-red-800`}
+          >
+            <Trash size={20} />
+            Eliminar foto
+          </button>
+        </div>
+      </dialog>
 
       <form action={logout}>
         <button className={`${button} border border-ink/30 hover:bg-ink/10`}>Cerrar sesión</button>
