@@ -3,22 +3,19 @@ import { mkdir, readdir, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { del, list, put } from "@vercel/blob";
 import { cacheLife, cacheTag } from "next/cache";
-import originals from "./gallery.json";
-import { up } from "./ui";
 
 export type Photo = { id: string; src: string };
 export type Group = { name: string; photos: Photo[] };
 
-export const groupNames = originals.map((group) => group.name);
+export const groupNames = ["Recientes", "Empresa", "Eventos", "Sectores"];
 
 // Vercel Blob once a store is connected, otherwise a git-ignored folder on this computer.
 const blob = Boolean(process.env.BLOB_READ_WRITE_TOKEN || process.env.BLOB_STORE_ID);
 const local = path.join(process.cwd(), "public", "uploads");
 
-// One file per fact, so two people editing at once cannot overwrite each other:
-// galeria/<group>/<time>-<id>.jpg is an uploaded photo, ocultas/<path> hides an original one.
-const UPLOADS = "galeria/";
-const HIDDEN = "ocultas/";
+// The files are the whole record: galeria/<group>/<time>-<id>.jpg, newest first by name.
+// The photos from the old WordPress site are named 0<n>-..., which keeps them in order after new ones.
+const ROOT = "galeria/";
 
 async function files(prefix: string): Promise<Photo[]> {
   if (blob) {
@@ -58,27 +55,17 @@ export async function getGallery(): Promise<Group[]> {
   cacheTag("gallery");
   cacheLife("max");
 
-  const [uploads, hidden] = await Promise.all([files(UPLOADS), files(HIDDEN)]);
-  const gone = new Set(hidden.map(({ id }) => id.slice(HIDDEN.length)));
-  uploads.sort((a, b) => (a.id < b.id ? 1 : -1)); // newest first
-  return originals.map(({ name, photos }) => ({
-    name,
-    photos: [
-      ...uploads.filter(({ id }) => id.startsWith(`${UPLOADS}${name}/`)),
-      ...photos.filter((photo) => !gone.has(photo)).map((photo) => ({ id: photo, src: up(photo) })),
-    ],
-  }));
+  const photos = (await files(ROOT)).sort((a, b) => (a.id < b.id ? 1 : -1));
+  return groupNames.map((name) => ({ name, photos: photos.filter(({ id }) => id.startsWith(`${ROOT}${name}/`)) }));
 }
 
 export async function addPhoto(group: string, jpeg: Buffer) {
-  await save(`${UPLOADS}${group}/${Date.now()}-${crypto.randomUUID().slice(0, 8)}.jpg`, jpeg, "image/jpeg");
+  await save(`${ROOT}${group}/${Date.now()}-${crypto.randomUUID().slice(0, 8)}.jpg`, jpeg, "image/jpeg");
 }
 
-/** Deletes an uploaded photo. An original one is only hidden: its file lives on the WordPress site. */
 export async function removePhoto(id: string) {
   const exists = (await getGallery()).some(({ photos }) => photos.some((photo) => photo.id === id));
   if (!exists) return; // already gone, or not a gallery photo
-  if (!id.startsWith(UPLOADS)) await save(`${HIDDEN}${id}`, Buffer.from("1"), "text/plain");
-  else if (blob) await del(id);
+  if (blob) await del(id);
   else await rm(path.join(local, id), { force: true });
 }

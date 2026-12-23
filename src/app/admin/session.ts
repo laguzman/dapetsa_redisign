@@ -1,5 +1,6 @@
 import "server-only";
 import { createHmac, timingSafeEqual } from "node:crypto";
+import { io } from "next/cache";
 import { cookies } from "next/headers";
 
 const COOKIE = "dapetsa_admin";
@@ -31,5 +32,6 @@ export async function isAdmin() {
   if (!process.env.ADMIN_PASSWORD || !expires || !signature) return false;
   const given = Buffer.from(signature, "hex");
   const expected = sign(`session:${expires}`);
+  await io(); // the clock may only be read at request time
   return given.length === expected.length && timingSafeEqual(given, expected) && Number(expires) > Date.now();
 }

@@ -12,7 +12,6 @@ const nextConfig: NextConfig = {
   },
   images: {
     remotePatterns: [
-      new URL("https://dapetsa.com/wp-content/uploads/**"),
       { protocol: "https", hostname: "*.public.blob.vercel-storage.com", pathname: "/galeria/**" },
     ],
   },

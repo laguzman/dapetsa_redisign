@@ -18,7 +18,7 @@ function MexicoFlag() {
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      src="https://s.w.org/images/core/emoji/17.0.2/svg/1f1f2-1f1fd.svg"
+      src={up("mexico.svg")}
       alt="🇲🇽"
       width={18}
       height={18}

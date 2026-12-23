@@ -1,5 +1,4 @@
-export const SITE = "https://dapetsa.com";
-export const up = (path: string) => `${SITE}/wp-content/uploads/${path}`;
+export const up = (path: string) => `/media/${path}`;
 export const WHATSAPP = "https://wa.me/593999434125";
 
 export const wrap = "mx-auto w-full max-w-7xl px-5 md:px-8";

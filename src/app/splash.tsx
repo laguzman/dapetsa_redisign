@@ -3,7 +3,6 @@
 import { useEffect, useRef } from "react";
 import { up } from "./ui";
 
-// Same-origin through the image optimizer, so the canvas may read its pixels.
 const LOGO = `/_next/image?url=${encodeURIComponent(up("2023/10/Logo.png"))}&w=1080&q=75`;
 const NAVY = "#0b0f2c";
 const ACCENT = [114, 188, 232];
